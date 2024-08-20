@@ -1,8 +1,5 @@
----
-
 ### Troubleshooting Guide for API Documentation
 
-```asciidoc
 = API Documentation: Troubleshooting Guide
 v1.0, 2024-08-20
 
