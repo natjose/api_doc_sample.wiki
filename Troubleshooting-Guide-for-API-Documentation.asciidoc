@@ -99,9 +99,9 @@ To diagnose issues more effectively:
 
 If you are unable to resolve your issue using this guide, please contact our support team:
 
-- **Email**: support@xyzsoftware.com
-- **Phone**: +1 (800) 123-4567
-- **Support Portal**: [https://support.xyzsoftware.com](https://support.xyzsoftware.com)
+- **Email**: nathanaeljosef@gmail.com
+- **Phone**: +91 8610301062
+- **Support Portal**: 
 
 Provide as much detail as possible, including the request you made, the full response received, and any error logs, to help us resolve your issue quickly.
 ```
