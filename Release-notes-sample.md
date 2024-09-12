@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 New Features
+## New Features
 
 ### 1. **User Role Management System**
    - Introduced a user role management system that allows administrators to assign roles and permissions.
@@ -29,7 +29,7 @@
 
    **Documentation**: [Advanced Search Filters](https://example.com/docs/advanced-search)
 
-## 🛠 Improvements
+##  Improvements
 
 ### 1. **Performance Enhancements**
    - **Query Optimization**: Reduced response time for large datasets by optimizing database queries.
@@ -46,7 +46,7 @@
    - **Color Contrast Improvements**:
      - Updated color schemes to comply with WCAG 2.1 standards for accessibility.
 
-## 🐛 Bug Fixes
+##  Bug Fixes
 
 ### 1. **Issue with Notification Delivery**
    - Fixed an issue where email notifications were not being sent for some user-triggered actions.
@@ -68,7 +68,7 @@
 
 ---
 
-## 🔧 Known Issues
+##  Known Issues
 
 ### 1. **Inconsistent Exporting of Reports**
    - Exported reports may display incorrect formatting in certain spreadsheet applications.
@@ -77,7 +77,7 @@
 ### 2. **Slow Loading on Older Devices**
    - Users with older mobile devices (e.g., iPhone 6 or older) may experience slow loading times on the dashboard.
 
-## 📅 Deprecations
+##  Deprecations
 
 ### 1. **Deprecated Endpoints**
    - The following API endpoints will be deprecated in version 3.0.0:
@@ -85,19 +85,19 @@
      - `POST /files/upload`
    - Please update your integrations to use the new `/v2/users` and `/v2/files` endpoints.
 
-## 📖 Documentation Updates
+##  Documentation Updates
    - The user manual has been updated to reflect the new role management and search features.
    - Added a new section on integrating our product with third-party applications via webhooks.
 
    **Read the full updated documentation**: [Product Documentation](https://example.com/docs)
 
-## 👩‍💻 Development Resources
+##  Development Resources
    - **SDK Update**: Our SDKs have been updated to support the new API endpoints.
    - **New GitHub Repository**: The codebase for custom widgets is now available for open-source contribution.
    
    **GitHub Link**: [GitHub Repository](https://github.com/example/project)
 
-## 🎉 Thank You
+##  Thank You
 We would like to extend our gratitude to all users who provided feedback and helped us improve the product. Your input is invaluable!
 
 If you encounter any issues or have suggestions, please contact our support team: [support@example.com](mailto:support@example.com)
